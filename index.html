@@ -49,6 +49,8 @@ a[style*="border-top: 2px dashed"]:hover{padding-left:12px !important}
 .desk-only{display:none}
 @media (min-width:1200px){.desk-only{display:block}}
 .mob-only{display:flex}
+.mob-img{display:block}
+@media (min-width:1200px){.mob-img{display:none}}
 @media (min-width:1200px){.mob-only{display:none}}
 div[style*="border-radius: 20px"]{position:relative;overflow:hidden}
 .spark{position:absolute;right:14px;top:14px;width:64px;height:36px;opacity:.9;pointer-events:none}
@@ -136,7 +138,7 @@ h1{font-size:44px !important}
 <section id="es-sobre" style="background: #1F3BDB; color: #FFFFFF">
 <div style="max-width: 1160px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 300px; min-width: 0; max-width: 400px; padding: 14px; border: 5px solid #FFEE6E; border-radius: 34px 18px 38px 22px; transform: rotate(-2deg)">
-<img src="juli.jpg?v=3" alt="Julieta Bertolino" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 22px">
+<picture><source media="(min-width: 1200px)" srcset="juli-trabajando.jpg?v=3"><img src="juli.jpg?v=3" alt="Julieta Bertolino" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 22px"></picture>
 </div>
 <div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
 <h2 style="margin: 0; font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.01em; text-transform: uppercase; color: #FFFFFF">Sobre mí</h2>
@@ -219,7 +221,7 @@ h1{font-size:44px !important}
 <section id="es-contacto" style="background: #EEF1FF">
 <div style="max-width: 900px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 24px">
 <div style="display: flex; gap: 16px; align-items: center"><h2 style="margin: 0; font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(38px, 6vw, 80px); line-height: 1.02; letter-spacing: -0.01em; text-transform: uppercase; color: #1F3BDB">Contactame</h2><svg width="56" height="56" viewBox="0 0 100 100" aria-hidden="true" style="flex: none;"><path d="M50 4 L60 38 L96 30 L68 54 L88 90 L52 68 L22 96 L30 60 L4 44 L40 38 Z" fill="none" stroke="#1F3BDB" stroke-width="5" stroke-linejoin="round"></path></svg></div>
-<img src="juli-trabajando.jpg?v=3" alt="Julieta Bertolino trabajando en su computadora" style="display: block; width: 100%; max-width: 360px; aspect-ratio: 3 / 4; object-fit: cover; object-position: center; border-radius: 22px">
+<img src="juli-trabajando.jpg?v=3" alt="Julieta Bertolino trabajando en su computadora" class="mob-img" style=" width: 100%; max-width: 360px; aspect-ratio: 3 / 4; object-fit: cover; object-position: center; border-radius: 22px">
 <p style="margin: 0; font-size: 18px; line-height: 1.7; color: #14206B">¿Trabajamos juntos? Trabajo con marcas de e-commerce y servicios en LATAM, de forma remota, por proyecto o con fee mensual. Escribime por donde te quede más cómodo.</p>
 <div style="display: flex; flex-direction: column; border-bottom: 2px dashed #C9D1FA">
 <a href="mailto:julietabertolino98@gmail.com" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 60px; padding: 14px 0; border-top: 2px dashed #C9D1FA; text-decoration: none"><span style="font-family: 'Space Mono', 'Courier New', monospace; font-size: 14px; color: #1F3BDB">EMAIL</span><span style="font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 600; font-size: clamp(15px, 1.8vw, 20px); color: #14206B">julietabertolino98@gmail.com →</span></a><a href="https://www.linkedin.com/in/julietabertolino" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 60px; padding: 14px 0; border-top: 2px dashed #C9D1FA; text-decoration: none"><span style="font-family: 'Space Mono', 'Courier New', monospace; font-size: 14px; color: #1F3BDB">LINKEDIN</span><span style="font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 600; font-size: clamp(15px, 1.8vw, 20px); color: #14206B">linkedin.com/in/julietabertolino →</span></a>
@@ -274,7 +276,7 @@ h1{font-size:44px !important}
 <section id="en-sobre" style="background: #1F3BDB; color: #FFFFFF">
 <div style="max-width: 1160px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; gap: 56px; align-items: center">
 <div style="flex: 1 1 300px; min-width: 0; max-width: 400px; padding: 14px; border: 5px solid #FFEE6E; border-radius: 34px 18px 38px 22px; transform: rotate(-2deg)">
-<img src="juli.jpg?v=3" alt="Julieta Bertolino" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 22px">
+<picture><source media="(min-width: 1200px)" srcset="juli-trabajando.jpg?v=3"><img src="juli.jpg?v=3" alt="Julieta Bertolino" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center top; border-radius: 22px"></picture>
 </div>
 <div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
 <h2 style="margin: 0; font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(36px, 5vw, 64px); line-height: 1.02; letter-spacing: -0.01em; text-transform: uppercase; color: #FFFFFF">About me</h2>
@@ -338,7 +340,7 @@ h1{font-size:44px !important}
 <section id="en-contacto" style="background: #EEF1FF">
 <div style="max-width: 900px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 24px">
 <div style="display: flex; gap: 16px; align-items: center"><h2 style="margin: 0; font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 800; font-size: clamp(38px, 6vw, 80px); line-height: 1.02; letter-spacing: -0.01em; text-transform: uppercase; color: #1F3BDB">Contact me</h2><svg width="56" height="56" viewBox="0 0 100 100" aria-hidden="true" style="flex: none;"><path d="M50 4 L60 38 L96 30 L68 54 L88 90 L52 68 L22 96 L30 60 L4 44 L40 38 Z" fill="none" stroke="#1F3BDB" stroke-width="5" stroke-linejoin="round"></path></svg></div>
-<img src="juli-trabajando.jpg?v=3" alt="Julieta Bertolino working at her laptop" style="display: block; width: 100%; max-width: 360px; aspect-ratio: 3 / 4; object-fit: cover; object-position: center; border-radius: 22px">
+<img src="juli-trabajando.jpg?v=3" alt="Julieta Bertolino working at her laptop" class="mob-img" style=" width: 100%; max-width: 360px; aspect-ratio: 3 / 4; object-fit: cover; object-position: center; border-radius: 22px">
 <p style="margin: 0; font-size: 18px; line-height: 1.7; color: #14206B">Let’s work together? I work remotely with e-commerce and service brands, per project or on a monthly retainer. Reach out wherever suits you best.</p>
 <div style="display: flex; flex-direction: column; border-bottom: 2px dashed #C9D1FA">
 <a href="mailto:julietabertolino98@gmail.com" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 60px; padding: 14px 0; border-top: 2px dashed #C9D1FA; text-decoration: none"><span style="font-family: 'Space Mono', 'Courier New', monospace; font-size: 14px; color: #1F3BDB">EMAIL</span><span style="font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 600; font-size: clamp(15px, 1.8vw, 20px); color: #14206B">julietabertolino98@gmail.com →</span></a><a href="https://www.linkedin.com/in/julietabertolino" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px; min-height: 60px; padding: 14px 0; border-top: 2px dashed #C9D1FA; text-decoration: none"><span style="font-family: 'Space Mono', 'Courier New', monospace; font-size: 14px; color: #1F3BDB">LINKEDIN</span><span style="font-family: 'Unbounded', 'Arial Black', sans-serif; font-weight: 600; font-size: clamp(15px, 1.8vw, 20px); color: #14206B">linkedin.com/in/julietabertolino →</span></a>
